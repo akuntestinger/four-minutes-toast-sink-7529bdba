@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the one-sentence entry to entry.txt."""
+"""Write the one-sentence morning-lie entry to entry.txt."""
 
 import os
 
